@@ -30,7 +30,7 @@ html
     <title>HTML5 Canvas</title>
     <script src="face.js"></script>
 </head>
-<h1>Asnin Linin W A (26004114)</h1>
+<h1>Asnin Libin W A (26004114)</h1>
 <body style="background-color: white">
     <canvas id="MyCanvas" width="800" height="600" style="border: 2px solid black;">
     </canvas>
@@ -89,8 +89,8 @@ ctx.fillText("ASNIN LIBIN (26004114)", 250, 530);
 
 
 ## OUTPUT
-![alt text](<Screenshot (66).png>)
 
+![ ](<Screenshot (68).png>)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
